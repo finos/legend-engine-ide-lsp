@@ -50,7 +50,7 @@
 
     <properties>
         <legend.engine.version>5.0.6</legend.engine.version>
-        <legend.sdlc.version>1.0.1</legend.sdlc.version>
+        <legend.sdlc.version>1.0.2</legend.sdlc.version>
 
         <logback.version>1.4.14</logback.version>
 
